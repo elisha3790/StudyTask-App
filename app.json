@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "StudyTask",
+    "slug": "studytask",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "studytask",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studytask.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6366F1"
+      },
+      "package": "com.studytask.app"
+    }
+  }
+}
